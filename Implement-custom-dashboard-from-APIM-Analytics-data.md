@@ -66,6 +66,6 @@ osgi> [2020-04-02 16:41:35,439]  INFO {io.siddhi.core.stream.output.sink.LogSink
 
 [2] https://docs.wso2.com/display/SP430/Store+APIs
 
-[3] https://docs.wso2.com/display/SP430/Managing+Stored+Data+via+REST+APIs#ManagingStoredDataviaRESTAPIs-Retrievingrecordsfromtablesandwindows
+[3] https://docs.wso2.com/display/SP430/Managing+Stored+Data+via+REST+APIs
 
 [4] https://docs.wso2.com/display/SP430/Publishing+Events
